@@ -31,7 +31,6 @@ I build features end to end, from APIs and databases to Angular front ends, and 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Zapp**](https://zapp-public.vercel.app) | Local services marketplace connecting people with verified providers *(in progress)* | NestJS, Prisma, React, Vite |
 | [**Formify**](https://formify-sepia.vercel.app) | Dynamic form builder: create, share and analyse custom forms | Angular, NestJS, Supabase |
 | [**RecipeGen**](https://recipe-generator-frontend-two.vercel.app) | Recipe discovery by name or main ingredient | Angular, NestJS, TheMealDB API |
 
